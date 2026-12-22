@@ -1,0 +1,11 @@
+.venv/
+.verify_run/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+
+.venv/
+.verify_run/
+.ipynb_checkpoints/
+.env
