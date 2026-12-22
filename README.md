@@ -1,5 +1,5 @@
 # blinkit-sales-analysis
-
+Student: Manideep Jammalpur | Tool used: Python 3 with pandas, NumPy, Matplotlib, seaborn, SciPy and openpyxl, in Jupyter Notebook
 The same page is in `screenshots/dashboard.pdf`, and all 17 charts are in `outputs/figures/`.
 
 ## Tech Stack
@@ -51,7 +51,8 @@ source .venv/bin/activate   # Windows: .venv\Scripts\activate
 python -m venv .venv
 
 # install dependencies
-pip install matplotlib numpy pandas scipy seaborn
+pip install IPython matplotlib numpy pandas scipy seaborn
+pip install jupyter
 
 # open the notebook and use Run All
 jupyter notebook "dashboard/BlinkIT_Grocery_Sales_Analysis.ipynb"
